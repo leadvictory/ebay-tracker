@@ -1,0 +1,14 @@
+.env
+data/ebay_tokens.json
+data/browser_session/
+data/images/
+data/logs
+data/accounts.json
+google_credentials.json
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+build/
+dist/
+browser/
